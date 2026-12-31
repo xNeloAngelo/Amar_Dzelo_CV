@@ -1,0 +1,281 @@
+.room
+{
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    background: radial-gradient(ellipse at top, #0e2447, #040916);
+    position: relative;
+}
+
+.stage
+{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.world
+{
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+}
+
+.world.retro
+{
+    image-rendering: pixelated;
+}
+
+.hover-tag
+{
+    position: absolute;
+    bottom: 3%;
+    left: 67%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0.56em 0.93em;
+    border: 2px solid #75f5ffa8;
+    box-shadow: 3px 3px #040517;
+    background: #031124e8;
+    text-transform: uppercase;
+    font: 17px/1 VaultPixel, monospace;
+    text-shadow: 2px 2px #30418d;
+    pointer-events: none;
+    animation: show 0.15s;
+}
+
+.hover-tag svg
+{
+    color: var(--aqua);
+}
+
+.fallback
+{
+    padding: 10px 24px;
+    position: absolute;
+    top: 40%;
+    text-align: center;
+    width: 100%;
+    color: #cde8ff;
+}
+
+.no-webgl .stage
+{
+    --dw: 94% !important;
+    --dh: 92% !important;
+}
+
+.no-webgl .stage .world
+{
+    visibility: hidden;
+}
+
+.no-webgl .terminal
+{
+    outline: 2px solid var(--aqua);
+}
+
+.terminal
+{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: var(--dw, 90%);
+    height: var(--dh, 84%);
+    overflow: hidden;
+    --tone: #61e5ff;
+    --bar: clamp(55px, 11cqh, 86px);
+    --ink: #090c20;
+    --line: #344677;
+    --panel: #171e40;
+    outline: 0;
+    background: var(--ink);
+    color: #edf5ff;
+    container-type: size;
+    font-family: VaultPixel, monospace;
+}
+
+.terminal.pink
+{
+    --tone: #ff8cce;
+}
+
+.terminal.amber
+{
+    --tone: #ffbc62;
+}
+
+.terminal[data-section='skills']
+{
+    --tone: #90f6ad;
+}
+
+.terminal[data-section='about']
+{
+    --tone: #bf9aff;
+}
+
+.terminal[data-section='contact']
+{
+    --tone: #ffce6e;
+}
+
+.terminal > .sound-control,
+.terminal > .exit,
+.terminal > .language
+{
+    position: absolute;
+    z-index: 2;
+    top: calc(var(--bar) / 2 - 17px);
+    right: 2cqw;
+    height: 34px;
+    width: 34px;
+    background: #111831;
+    border: 2px solid #7281b9;
+    border-radius: 0;
+    box-shadow: inset 0 -3px #060c21;
+    font:
+        18px VaultPixel,
+        monospace;
+    color: #f4f7ff;
+}
+
+.terminal > .language
+{
+    right: calc(2cqw + 42px);
+    padding: 0;
+    min-width: 55px;
+}
+
+.terminal > .sound-control
+{
+    right: calc(2cqw + 105px);
+}
+
+.terminal > .sound-control:hover,
+.terminal > .exit:hover,
+.terminal > .language:hover
+{
+    border-color: var(--tone);
+    color: var(--tone);
+}
+
+.screen-content
+{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    animation: power-on 0.29s ease-out;
+    scrollbar-color: var(--tone) #071227;
+    scrollbar-width: thin;
+}
+
+@keyframes power-on
+{
+    0%
+    {
+        opacity: 0;
+        clip-path: inset(47% 0);
+        filter: brightness(2.4);
+    }
+
+    100%
+    {
+        opacity: 1;
+        clip-path: inset(0);
+        filter: brightness(1);
+    }
+}
+
+.loading
+{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+    padding: 18px;
+    font-size: clamp(16px, 2.4cqw, 24px);
+    color: var(--tone);
+}
+
+.loading h2
+{
+    font: inherit;
+    font-size: clamp(24px, 5cqw, 56px);
+    text-shadow: 3px 3px #233974;
+}
+
+.load-track
+{
+    height: 12px;
+    background: #1e2c53;
+    width: min(70cqw, 420px);
+}
+
+.load-track i
+{
+    display: block;
+    background: var(--tone);
+    height: 100%;
+    transform-origin: left;
+    animation: load steps(16) both;
+}
+
+@keyframes load
+{
+    from
+    {
+        transform: scaleX(0.02);
+    }
+
+    to
+    {
+        transform: scaleX(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce)
+{
+    *,
+    *::before,
+    *::after
+    {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+.telemetry
+{
+    position: absolute;
+    z-index: 20;
+    bottom: 8px;
+    left: 8px;
+    background: #020912e8;
+    color: #90ffe8;
+    padding: 5px 8px;
+    font:
+        12px/1.45 Consolas,
+        monospace;
+    pointer-events: none;
+    max-width: calc(100% - 16px);
+}
+
+.fallback a
+{
+    color: var(--aqua);
+}

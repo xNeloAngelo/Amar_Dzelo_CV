@@ -1,0 +1,477 @@
+{
+  "name": "Amar Dželo",
+  "role": {
+    "en": "Software Developer | Software Engineer",
+    "de": "Softwareentwickler | Softwareingenieur",
+    "bs": "Softverski programer | Softverski inženjer"
+  },
+  "location": {
+    "en": "Tuzla, Bosnia and Herzegovina",
+    "de": "Tuzla, Bosnien und Herzegowina",
+    "bs": "Tuzla, Bosna i Hercegovina"
+  },
+  "email": "amardzelo@yahoo.com",
+  "phone": "+387 61 367 003",
+  "linkedin": "amar-dzelo-375078255",
+  "intro": {
+    "en": "I’m a software developer based in Tuzla with a degree in Informatics and Computer Engineering. I build responsive web apps with React, Vite and JavaScript, connect them to REST APIs and Node.js services, and deploy them on Ubuntu with Nginx. I’ve also built an Android ordering app and modelled products and places in 3D. I’m looking for a full-time role in web and software development.",
+    "de": "Ich bin Softwareentwickler aus Tuzla mit einem Abschluss in Informatik und Computertechnik. Ich entwickle responsive Webanwendungen mit React, Vite und JavaScript, binde REST-APIs und Node.js-Dienste an und betreibe die Anwendungen mit Nginx unter Ubuntu. Außerdem habe ich eine Android-Bestellapp entwickelt und Produkte und Orte in 3D modelliert. Ich suche eine Vollzeitstelle in der Web- und Softwareentwicklung.",
+    "bs": "Softverski sam programer iz Tuzle i diplomirani inženjer informatike i računarstva. U Reactu, Viteu i JavaScriptu razvijam responzivne web aplikacije, povezujem ih s REST API-jima i Node.js servisima te ih postavljam na Ubuntu servere uz Nginx. Razvio sam i Android aplikaciju za naručivanje te izrađivao 3D modele proizvoda i lokacija. Tražim posao s punim radnim vremenom u oblasti web i softverskog razvoja."
+  },
+  "experience": [
+    {
+      "title": {
+        "en": "Software Developer",
+        "de": "Softwareentwickler",
+        "bs": "Softverski programer"
+      },
+      "employer": "W-N Corporation d.o.o.",
+      "location": "Tuzla",
+      "date": {
+        "en": "Nov 2024 – Present",
+        "de": "Nov. 2024 – heute",
+        "bs": "Novembar 2024. – danas"
+      },
+      "tasks": [
+        {
+          "en": "Build and maintain responsive interfaces with React, Vite, JavaScript, HTML and CSS.",
+          "de": "Mit React, Vite, JavaScript, HTML und CSS entwickle und pflege ich responsive Benutzeroberflächen.",
+          "bs": "Razvijam i održavam responzivne korisničke interfejse koristeći React, Vite, JavaScript, HTML i CSS."
+        },
+        {
+          "en": "Connect React components to REST APIs, Node.js services and WordPress so editors can update content directly.",
+          "de": "Ich verbinde React-Komponenten mit REST-APIs, Node.js-Diensten und WordPress, damit die Redaktion Inhalte selbst aktualisieren kann.",
+          "bs": "Povezujem React komponente s REST API-jima, Node.js servisima i WordPressom kako bi urednici mogli samostalno ažurirati sadržaj."
+        },
+        {
+          "en": "Deploy applications on Ubuntu with Nginx, manage hosting through cPanel and troubleshoot production issues.",
+          "de": "Ich stelle Anwendungen mit Nginx unter Ubuntu bereit, verwalte das Hosting über cPanel und behebe Fehler im laufenden Betrieb.",
+          "bs": "Postavljam aplikacije na Ubuntu servere uz Nginx, upravljam hostingom putem cPanela i otklanjam greške u produkciji."
+        },
+        {
+          "en": "Test layouts across devices and browsers, maintain WordPress and Elementor sites and create graphics and 3D product visuals.",
+          "de": "Ich teste Layouts auf verschiedenen Geräten und in mehreren Browsern, pflege WordPress-Seiten mit Elementor und erstelle Grafiken und 3D-Produktansichten.",
+          "bs": "Testiram prikaz na različitim uređajima i preglednicima, održavam stranice u WordPressu i Elementoru te izrađujem grafike i 3D prikaze proizvoda."
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": {
+        "en": "International Business Information Academy Tuzla",
+        "de": "International Business Information Academy Tuzla",
+        "bs": "Internacionalna poslovno-informaciona akademija Tuzla"
+      },
+      "subject": {
+        "en": "Informatics and Computer Engineering",
+        "de": "Informatik und Computertechnik",
+        "bs": "Informatika i računarstvo"
+      },
+      "date": "2020 – 2024",
+      "graduation": {
+        "en": "I earned my degree on 28 April 2026.",
+        "de": "Am 28. April 2026 erhielt ich meinen Abschluss.",
+        "bs": "Diplomu sam stekao 28. aprila 2026."
+      },
+      "thesis": {
+        "en": "For my final project, I built A.R.O.A., an Android app that sends restaurant orders from the table to the kitchen.",
+        "de": "Für meine Abschlussarbeit entwickelte ich A.R.O.A., eine Android-App, die Bestellungen vom Tisch direkt an die Küche sendet.",
+        "bs": "Za završni rad razvio sam A.R.O.A., Android aplikaciju koja šalje narudžbe od stola direktno u kuhinju."
+      }
+    },
+    {
+      "school": {
+        "en": "American University in Bosnia and Herzegovina",
+        "de": "American University in Bosnia and Herzegovina",
+        "bs": "Američki univerzitet u Bosni i Hercegovini"
+      },
+      "subject": {
+        "en": "Software Engineering studies",
+        "de": "Studium der Softwaretechnik",
+        "bs": "Studij softverskog inženjerstva"
+      },
+      "date": "2018 – 2020"
+    },
+    {
+      "school": {
+        "en": "High School of Electrical Engineering Tuzla",
+        "de": "Elektrotechnische Mittelschule Tuzla",
+        "bs": "JU Srednja elektrotehnička škola Tuzla"
+      },
+      "subject": {
+        "en": "Computer Science Technician",
+        "de": "Techniker für Informatik",
+        "bs": "Tehničar računarstva"
+      },
+      "date": "2014 – 2018"
+    }
+  ],
+  "skills": [
+    {
+      "name": {
+        "en": "Frontend",
+        "de": "Frontend",
+        "bs": "Frontend"
+      },
+      "tools": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ],
+      "details": {
+        "React": {
+          "en": "On Poslovni.ba I built reusable React sections that display articles and other content from WordPress.",
+          "de": "Für Poslovni.ba entwickelte ich wiederverwendbare React-Komponenten, die Beiträge und andere WordPress-Inhalte anzeigen.",
+          "bs": "Za Poslovni.ba izradio sam React komponente koje na više stranica prikazuju članke i drugi sadržaj iz WordPressa."
+        },
+        "Vite": {
+          "en": "I used Vite to preview changes locally and build the files I deployed for Wett-Bet and Poslovni.ba.",
+          "de": "Mit Vite testete ich Änderungen lokal und erstellte die Produktionsdateien für Wett-Bet und Poslovni.ba.",
+          "bs": "U Viteu sam lokalno provjeravao izmjene i pripremao datoteke za objavu stranica Wett-Bet i Poslovni.ba."
+        },
+        "JavaScript": {
+          "en": "On Wett-Bet I used JavaScript to update game categories and account screens when the API returned new data.",
+          "de": "Bei Wett-Bet aktualisierte ich mit JavaScript die Spielkategorien und Kontoseiten, sobald neue API-Daten vorlagen.",
+          "bs": "Na Wett-Betu sam JavaScriptom ažurirao kategorije igara i prikaz računa kada stignu novi podaci s API-ja."
+        },
+        "HTML5": {
+          "en": "I structured Poslovni.ba pages with headings, navigation and article sections that editors could populate through WordPress.",
+          "de": "Für Poslovni.ba strukturierte ich Überschriften, Navigation und Artikelbereiche für Inhalte aus WordPress.",
+          "bs": "Na Poslovni.ba sam organizovao naslove, navigaciju i sekcije članaka koje urednici popunjavaju putem WordPressa."
+        },
+        "CSS3": {
+          "en": "I adapted Wett-Bet’s navigation, promotional banners and game grids to fit phones and desktops.",
+          "de": "Ich passte Navigation, Aktionsbanner und Spielraster von Wett-Bet an Smartphones und Desktop-Bildschirme an.",
+          "bs": "Na Wett-Betu sam prilagodio navigaciju, promotivne banere i raspored igara za mobitele i računare."
+        }
+      }
+    },
+    {
+      "name": {
+        "en": "Backend & data",
+        "de": "Backend & Daten",
+        "bs": "Backend i podaci"
+      },
+      "tools": [
+        "Node.js",
+        "Express",
+        "REST APIs",
+        "SQL",
+        "PostgreSQL",
+        "SQLite",
+        "Firebase"
+      ],
+      "details": {
+        "Node.js": {
+          "en": "I used Node.js on the SOMNO server to connect the storefront and admin panel to the same product catalogue.",
+          "de": "Bei SOMNO verband ich den Onlineshop und die Verwaltung über einen Node.js-Server mit demselben Produktkatalog.",
+          "bs": "Za SOMNO sam preko Node.js servera povezao web trgovinu i administraciju s istim katalogom proizvoda."
+        },
+        "Express": {
+          "en": "I used Express to handle API requests from the SOMNO shop and admin panel. I also worked on the backend for Jezero Bistarac.",
+          "de": "Mit Express verarbeitete ich API-Anfragen aus dem SOMNO-Shop und der Verwaltung. Auch am Backend für Jezero Bistarac habe ich mitgearbeitet.",
+          "bs": "U Expressu sam obrađivao API zahtjeve iz SOMNO trgovine i administracije. Radio sam i na backendu za Jezero Bistarac."
+        },
+        "REST APIs": {
+          "en": "For Wett-Bet I connected the new React interface to the existing backend and external providers, then tested the account flows.",
+          "de": "Bei Wett-Bet band ich das neue React-Frontend an das bestehende Backend und externe Anbieter an und testete die Kontofunktionen.",
+          "bs": "Za Wett-Bet sam povezao novi React interfejs s postojećim backendom i vanjskim servisima te testirao funkcije korisničkog računa."
+        },
+        "SQL": {
+          "en": "For SOMNO I worked with relationships between products and categories to retrieve the items in each part of the catalogue.",
+          "de": "Für SOMNO nutzte ich die Beziehungen zwischen Produkten und Kategorien, um die Artikel eines Katalogbereichs abzurufen.",
+          "bs": "Za SOMNO sam koristio veze između proizvoda i kategorija da dohvatim artikle u pojedinim dijelovima kataloga."
+        },
+        "PostgreSQL": {
+          "en": "SOMNO uses PostgreSQL for its product catalogue. I worked with the product and category records shared by the storefront and admin panel.",
+          "de": "Bei SOMNO arbeitete ich mit den Produkt- und Kategoriedaten in PostgreSQL, die Shop und Verwaltung gemeinsam nutzen.",
+          "bs": "U PostgreSQL bazi za SOMNO radio sam s podacima o proizvodima i kategorijama koje koriste i trgovina i administracija."
+        },
+        "SQLite": {
+          "en": "In A.R.O.A. I used SQLite for data stored locally on the Android device.",
+          "de": "In A.R.O.A. nutzte ich SQLite für die lokale Datenspeicherung auf dem Android-Gerät.",
+          "bs": "U aplikaciji A.R.O.A. koristio sam SQLite za lokalnu pohranu podataka na Android uređaju."
+        },
+        "Firebase": {
+          "en": "I used Firebase in A.R.O.A. to keep kitchen and service staff up to date as orders changed.",
+          "de": "In A.R.O.A. synchronisierte ich mit Firebase Änderungen an Bestellungen zwischen Küche und Service.",
+          "bs": "U aplikaciji A.R.O.A. putem Firebasea sam sinhronizovao promjene narudžbi između kuhinje i konobara."
+        }
+      }
+    },
+    {
+      "name": {
+        "en": "Mobile & languages",
+        "de": "Mobil & Sprachen",
+        "bs": "Mobilne aplikacije i jezici"
+      },
+      "tools": [
+        "Android Studio",
+        "Java",
+        "C#"
+      ],
+      "details": {
+        "Android Studio": {
+          "en": "I built and tested the guest, waiter, manager and administrator screens for my A.R.O.A. graduation project.",
+          "de": "Für meine Abschlussarbeit A.R.O.A. entwickelte und testete ich die Ansichten für Gäste, Service, Management und Verwaltung.",
+          "bs": "Za završni rad A.R.O.A. izradio sam i testirao ekrane za goste, konobare, menadžere i administratore."
+        },
+        "Java": {
+          "en": "I wrote the ordering logic in A.R.O.A., from submitting an order at the table to requesting the bill.",
+          "de": "In A.R.O.A. programmierte ich den Ablauf von der Bestellung am Tisch bis zur Anforderung der Rechnung.",
+          "bs": "U Javi sam razvio tok naručivanja u aplikaciji A.R.O.A., od slanja narudžbe sa stola do zahtjeva za račun."
+        },
+        "C#": {
+          "en": "I use classes and methods to separate data from the logic that works with it.",
+          "de": "Mit Klassen und Methoden trenne ich die Daten von der Logik, die sie verarbeitet.",
+          "bs": "Pomoću klasa i metoda razdvajam podatke od logike koja ih obrađuje."
+        }
+      }
+    },
+    {
+      "name": {
+        "en": "Infrastructure & CMS",
+        "de": "Infrastruktur & CMS",
+        "bs": "Infrastruktura i CMS"
+      },
+      "tools": [
+        "Ubuntu",
+        "Nginx",
+        "cPanel",
+        "WordPress",
+        "WordPress REST API",
+        "Elementor"
+      ],
+      "details": {
+        "Ubuntu": {
+          "en": "I deployed the Wett-Bet frontend on Ubuntu and checked server files and logs when production issues came up.",
+          "de": "Ich stellte das Wett-Bet-Frontend unter Ubuntu bereit und prüfte bei Problemen Serverdateien und Protokolle.",
+          "bs": "Postavio sam Wett-Bet frontend na Ubuntu server i provjeravao datoteke i logove kada se pojave problemi u produkciji."
+        },
+        "Nginx": {
+          "en": "I configured Nginx to serve Wett-Bet’s Vite build and checked that updated files reached visitors after deployment.",
+          "de": "Ich konfigurierte Nginx für die mit Vite erstellte Wett-Bet-Website und prüfte nach dem Deployment, ob die neuen Dateien ausgeliefert wurden.",
+          "bs": "Podesio sam Nginx za posluživanje Wett-Bet stranice iz Vite builda i nakon objave provjeravao učitavaju li se nove datoteke."
+        },
+        "cPanel": {
+          "en": "I use cPanel to manage website files, domains and hosting settings.",
+          "de": "Mit cPanel verwalte ich Webdateien, Domains und Hosting-Einstellungen.",
+          "bs": "U cPanelu upravljam datotekama stranica, domenama i postavkama hostinga."
+        },
+        "WordPress": {
+          "en": "On Poslovni.ba, editors manage content in WordPress while React handles the public site. For Divalić I maintain the furniture catalogue.",
+          "de": "Bei Poslovni.ba pflegt die Redaktion Inhalte in WordPress und React zeigt sie an. Für Divalić betreue ich den Möbelkatalog.",
+          "bs": "Na Poslovni.ba urednici uređuju sadržaj u WordPressu, a React ga prikazuje posjetiocima. Za Divalić održavam katalog namještaja."
+        },
+        "WordPress REST API": {
+          "en": "I fetched content from WordPress for Poslovni.ba and mapped the returned data to reusable React components.",
+          "de": "Für Poslovni.ba rief ich Inhalte aus WordPress ab und ordnete die Daten wiederverwendbaren React-Komponenten zu.",
+          "bs": "Za Poslovni.ba sam preuzimao sadržaj iz WordPressa i povezivao dobijene podatke s React komponentama."
+        },
+        "Elementor": {
+          "en": "I used Elementor to arrange product photos and descriptions on Divalić furniture pages and check the mobile layout.",
+          "de": "Mit Elementor ordnete ich Produktfotos und Beschreibungen für Divalić an und prüfte die mobile Ansicht.",
+          "bs": "U Elementoru sam rasporedio fotografije i opise namještaja na stranicama Divalića te provjeravao prikaz na mobitelu."
+        }
+      }
+    },
+    {
+      "name": {
+        "en": "Design & 3D",
+        "de": "Design & 3D",
+        "bs": "Dizajn i 3D"
+      },
+      "tools": [
+        "Blender",
+        "Photoshop",
+        "Illustrator",
+        "After Effects",
+        "Premiere Pro"
+      ],
+      "details": {
+        "Blender": {
+          "en": "I modelled the shoreline and facilities at Jezero Bistarac and created 3D furniture models for Divalić.",
+          "de": "Ich modellierte das Ufer und die Anlagen von Jezero Bistarac sowie Möbel für Divalić.",
+          "bs": "Modelirao sam obalu i objekte na Jezeru Bistarac te izradio 3D modele namještaja za Divalić."
+        },
+        "Photoshop": {
+          "en": "I prepared campaign artwork for the Zaharex rebrand and edited images for the Jezero Bistarac website.",
+          "de": "Ich erstellte Kampagnenmotive für den neuen Auftritt von Zaharex und bearbeitete Bilder für Jezero Bistarac.",
+          "bs": "Pripremao sam vizuale za kampanje u sklopu rebrendiranja Zaharexa i obrađivao fotografije za stranicu Jezera Bistarac."
+        },
+        "Illustrator": {
+          "en": "I created vector artwork for Zaharex so the same brand elements could be resized for web pages and campaign materials.",
+          "de": "Ich gestaltete Vektorgrafiken für Zaharex, damit sich die Markenelemente für Websites und Kampagnen skalieren lassen.",
+          "bs": "Za Zaharex sam izradio vektorske grafike kako bih iste elemente brenda mogao prilagoditi stranicama i kampanjama."
+        },
+        "After Effects": {
+          "en": "I animated furniture visuals and text for short Divalić videos and prepared timed ads for W-N’s LED display.",
+          "de": "Ich animierte Möbelbilder und Texte für kurze Divalić-Videos und erstellte zeitlich abgestimmte Spots für die LED-Anzeige von W-N.",
+          "bs": "Animirao sam slike namještaja i tekst za kratke videe Divalića te pripremao vremenski usklađene reklame za LED displej W-N-a."
+        },
+        "Premiere Pro": {
+          "en": "I edit short videos, trim clips and time cuts to the soundtrack.",
+          "de": "Ich schneide kurze Videos, kürze Clips und stimme Schnitte auf die Tonspur ab.",
+          "bs": "Montiram kratke videe, skraćujem kadrove i usklađujem rezove sa zvukom."
+        }
+      }
+    },
+    {
+      "name": {
+        "en": "Currently learning",
+        "de": "Aktuell lerne ich",
+        "bs": "Trenutno učim"
+      },
+      "tools": [
+        "TypeScript",
+        "Next.js"
+      ],
+      "details": {
+        "TypeScript": {
+          "en": "I’m learning how to type React component props and API responses.",
+          "de": "Ich lerne, wie ich React-Props und API-Antworten typisiere.",
+          "bs": "Učim kako definisati tipove za svojstva React komponenti i API odgovore."
+        },
+        "Next.js": {
+          "en": "I’m learning how routing and server rendering work in a Next.js application.",
+          "de": "Ich lerne, wie Routing und serverseitiges Rendern in Next.js funktionieren.",
+          "bs": "Učim kako u Next.js aplikaciji funkcionišu rute i prikaz stranica na serveru."
+        }
+      }
+    }
+  ],
+  "projects": [
+    {
+      "title": "Zaharex",
+      "date": {
+        "en": "Jul 2026 – Ongoing",
+        "de": "Juli 2026 – laufend",
+        "bs": "Juli 2026. – u toku"
+      },
+      "tools": [
+        "Photoshop",
+        "Illustrator"
+      ],
+      "detail": {
+        "en": "Currently working on refreshing the Zaharex brand and planning how customers move from the website to the webshop. Also working on brand and campaign artwork, mapping out pages and content, and coordinating development, launch preparation and ongoing maintenance.",
+        "de": "Derzeit in Arbeit sind der neue Markenauftritt von Zaharex und die Planung des Kundenwegs von der Website zum Onlineshop. Weitere Aufgaben sind die Gestaltung von Marken- und Kampagnenmaterial, die Strukturierung von Seiten und Inhalten sowie die Koordination von Entwicklung, Launch und laufender Pflege.",
+        "bs": "Trenutno radim na osvježavanju vizuelnog identiteta brenda Zaharex i planiranju puta kupca od web stranice do web trgovine. Također radim na materijalima za brend i kampanje, osmišljavam strukturu stranica i sadržaja te koordiniram razvoj, pripremu za objavu i održavanje."
+      },
+      "start": "2026-07"
+    },
+    {
+      "title": "Poslovni.ba",
+      "detail": {
+        "en": "Independently built the frontend with React and Vite. Editors publish content in WordPress, and the site uses the WordPress REST API to display it in reusable sections. Styled the pages, tested them across browsers and devices, and maintained the integration.",
+        "de": "Frontend eigenständig mit React und Vite entwickelt. Die Redaktion veröffentlicht Inhalte in WordPress. Die Website ruft sie über die WordPress REST API ab und zeigt sie in wiederverwendbaren Abschnitten an. Seiten gestaltet, auf verschiedenen Geräten und in mehreren Browsern getestet und die Anbindung gepflegt.",
+        "bs": "Samostalno izradio frontend u Reactu i Viteu. Urednici objavljuju sadržaj u WordPressu, a stranica ga putem WordPress REST API-ja prikazuje u komponentama koje se koriste na više stranica. Stilizirao stranice, testirao ih na različitim uređajima i preglednicima te održavao integraciju."
+      },
+      "tools": [
+        "React",
+        "Vite",
+        "WordPress",
+        "WordPress REST API",
+        "HTML5",
+        "CSS3"
+      ],
+      "date": {
+        "en": "Mar – Apr 2026",
+        "de": "März – Apr. 2026",
+        "bs": "Mart – april 2026."
+      },
+      "start": "2026-03"
+    },
+    {
+      "title": "Wett-Bet",
+      "detail": {
+        "en": "Independently redesigned and built the sportsbook and casino frontend, including mobile navigation, promotions, game categories and account screens. Connected it to the existing backend and vendor APIs, deployed it on Ubuntu with Nginx, and resolved production issues.",
+        "de": "Frontend für Sportwetten und Casino eigenständig neu gestaltet und entwickelt, von der mobilen Navigation über Aktionen und Spielkategorien bis zum Kundenkonto. Bestehendes Backend und externe APIs angebunden, die Website mit Nginx unter Ubuntu bereitgestellt und Fehler im laufenden Betrieb behoben.",
+        "bs": "Samostalno redizajnirao i razvio frontend za sportsko klađenje i kazino, od mobilne navigacije i promocija do kategorija igara i korisničkog računa. Povezao ga s postojećim backendom i API-jima dobavljača, postavio na Ubuntu server uz Nginx i otklanjao greške u produkciji."
+      },
+      "tools": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "CSS3",
+        "REST APIs",
+        "Ubuntu",
+        "Nginx"
+      ],
+      "date": {
+        "en": "Dec 2025 – Jun 2026",
+        "de": "Dez. 2025 – Juni 2026",
+        "bs": "Decembar 2025. – juni 2026."
+      },
+      "start": "2025-12"
+    },
+    {
+      "title": "Jezero Bistarac",
+      "detail": {
+        "en": "Worked on the website structure, interactive React views and backend services in Node.js and Express for this ecotourism destination in Lukavac. Prepared web graphics and modelled the shoreline and facilities in Blender to help visitors find their way around.",
+        "de": "Für dieses Ausflugsziel in Lukavac an der Seitenstruktur, interaktiven React-Ansichten und dem Backend mit Node.js und Express mitgearbeitet. Webgrafiken erstellt und das Ufer sowie die Anlagen in Blender modelliert, damit sich Besucher leichter orientieren können.",
+        "bs": "Radio na strukturi web stranice, interaktivnim prikazima u Reactu i backendu u Node.js-u i Expressu za ovu ekoturističku destinaciju u Lukavcu. Pripremio grafike za web i u Blenderu modelirao obalu i objekte kako bi se posjetioci lakše snašli."
+      },
+      "tools": [
+        "React",
+        "Node.js",
+        "Express",
+        "Blender",
+        "Photoshop",
+        "Illustrator"
+      ],
+      "date": {
+        "en": "May 2025 – On hold",
+        "de": "Mai 2025 – pausiert",
+        "bs": "Maj 2025. – na čekanju"
+      },
+      "start": "2025-05"
+    },
+    {
+      "title": "SOMNO by Zaharex",
+      "detail": {
+        "en": "Worked on the storefront, product catalogue and administration tools for a mattress webshop. Prepared transactional emails and tested checkout and payment flows. Currently in pre-production, awaiting final approvals for deployment.",
+        "de": "Für einen Matratzenshop arbeitete ich am Onlineshop, am Produktkatalog und an den Verwaltungswerkzeugen. Ich erstellte Bestellmails und testete den gesamten Bestell- und Zahlungsablauf. Der Shop befindet sich derzeit in der Vorproduktion und wartet auf die letzten Freigaben für den Produktivbetrieb.",
+        "bs": "Radio sam na web trgovini madracima, katalogu proizvoda i alatima za administraciju. Pripremio sam transakcijske e-poruke te testirao naručivanje i plaćanje. Trenutno u pretprodukciji, čeka se završno odobrenje za puštanje u rad."
+      },
+      "tools": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "SQL"
+      ]
+    },
+    {
+      "title": "A.R.O.A.",
+      "detail": {
+        "en": "Built an Android restaurant ordering app for guests, waiters, managers and administrators. Orders move from the table to the kitchen, with synchronized updates and payment requests.",
+        "de": "Android-App für Gäste, Servicepersonal, Management und Administration entwickelt. Bestellungen gehen vom Tisch direkt in die Küche. Die App synchronisiert Statusänderungen und Zahlungsanfragen.",
+        "bs": "Razvio Android aplikaciju za goste, konobare, menadžere i administratore. Narudžbe stižu sa stola direktno u kuhinju uz sinhronizaciju statusa i zahtjeva za plaćanje."
+      },
+      "tools": [
+        "Android Studio",
+        "Java",
+        "SQLite",
+        "Firebase"
+      ]
+    },
+    {
+      "title": "Divalić",
+      "detail": {
+        "en": "Maintaining the furniture catalogue and responsive product pages. Creating 3D furniture models, catalogue artwork and campaign visuals.",
+        "de": "Pflege des Möbelkatalogs und der responsiven Produktseiten. Erstellung von 3D-Möbelmodellen, Kataloggrafiken und Werbemotiven.",
+        "bs": "Održavanje kataloga namještaja i stranica proizvoda prilagođenih različitim ekranima. Izrada 3D modela namještaja, grafika za katalog i vizuala za kampanje."
+      },
+      "tools": [
+        "WordPress",
+        "Elementor",
+        "Blender",
+        "After Effects"
+      ]
+    }
+  ]
+}

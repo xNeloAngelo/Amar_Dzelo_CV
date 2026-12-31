@@ -1,0 +1,328 @@
+dialog
+{
+    width: min(93vw, 500px);
+    max-width: none;
+    max-height: 94dvh;
+    overflow: auto;
+    overscroll-behavior: contain;
+    background: #071328;
+    border: 1px solid #60d6fbbb;
+    border-radius: 0;
+    color: #f4fbff;
+    padding: 0;
+    box-shadow:
+        0 25px 95px #000a,
+        0 0 44px #00cfff24;
+    scrollbar-width: thin;
+    scrollbar-color: #298faf #09132b;
+}
+
+body:has(dialog[open])
+{
+    overflow: hidden;
+}
+
+dialog[open]
+{
+    animation: show 0.18s ease-out;
+}
+
+@keyframes show
+{
+    from
+    {
+        transform: translateY(12px);
+        opacity: 0.4;
+    }
+
+    to
+    {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+dialog.wide
+{
+    width: min(94vw, 760px);
+}
+
+dialog::backdrop
+{
+    background: #000514ba;
+    backdrop-filter: blur(7px);
+}
+
+.shell
+{
+    position: relative;
+    padding: clamp(22px, 4.5vw, 36px);
+    background: #090c20;
+    color: white;
+    font:
+        20px VaultPixel,
+        monospace;
+    border-top: 4px solid var(--aqua);
+}
+
+.shell .kicker
+{
+    font-size: 16px;
+    letter-spacing: 0.025em;
+}
+
+.shell button,
+.shell .language,
+.shell h2
+{
+    font-family: inherit;
+    border-radius: 0;
+    font-weight: 400;
+}
+
+.shell button:not(.icon-btn)
+{
+    font-size: 19px;
+    box-shadow: inset 0 -3px #0004;
+}
+
+.shell .choices button
+{
+    background: #151d3e;
+}
+
+.shell .language
+{
+    font-size: 18px;
+    padding: 0;
+}
+
+.close
+{
+    width: 36px;
+    position: absolute;
+    right: 16px;
+    top: 16px;
+    z-index: 1;
+}
+
+.kicker,
+.counter,
+.outline,
+.primary,
+.victory,
+.game-actions,
+.actions,
+.choices button,
+.text-action,
+.dpad,
+.dpad button
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.kicker,
+.counter
+{
+    color: var(--aqua);
+    font-size: 0.86rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+}
+
+.kicker
+{
+    justify-content: flex-start;
+    padding-right: 29px;
+}
+
+.kicker.success
+{
+    color: #65ffd5;
+}
+
+.shell h2
+{
+    font-size: clamp(1.75rem, 5vw, 2.35rem);
+    margin: 16px 0 9px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.shell h3
+{
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: #72f2ff;
+    letter-spacing: 0.1em;
+    margin-top: 24px;
+}
+
+.shell p
+{
+    font: inherit;
+    line-height: 1.3;
+    color: #c0cee5;
+}
+
+.shell p + p
+{
+    margin-top: 14px;
+}
+
+.actions,
+.game-actions
+{
+    margin-top: 24px;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.actions
+{
+    justify-content: flex-start;
+}
+
+.game-actions
+{
+    justify-content: space-between;
+    border-top: 1px solid #3d628566;
+    padding-top: 18px;
+}
+
+.outline,
+.primary,
+.text-action,
+.dpad button
+{
+    min-height: 42px;
+    font-size: 1rem;
+    border-radius: 7px;
+    transition: 0.16s;
+}
+
+.primary,
+.outline
+{
+    padding: 10px 16px;
+}
+
+.primary
+{
+    background: #7cf4ff;
+    color: #021826;
+    font-weight: 600;
+}
+
+.primary:hover
+{
+    background: #c6fdff;
+    box-shadow: 0 0 18px #3bdeff5c;
+}
+
+.outline,
+.dpad button
+{
+    border: 1px solid #357b9c;
+    background: #08203ab0;
+    color: #a7f3ff;
+}
+
+.outline:hover:not(:disabled),
+.dpad button:hover
+{
+    border-color: #5dfeff;
+    background: #134266;
+}
+
+.outline.red
+{
+    border-color: #ef5174;
+    color: #ffb1bb;
+    background: #420e25;
+}
+
+.outline.red:hover:not(:disabled)
+{
+    background: #862742;
+    border-color: #ff8d91;
+}
+
+.text-action
+{
+    color: #a7e9ff;
+    text-decoration: underline;
+    text-decoration-color: #528299;
+    text-underline-offset: 4px;
+}
+
+.text-action:hover
+{
+    color: white;
+}
+
+.choices
+{
+    margin-top: 24px;
+    display: grid;
+    gap: 9px;
+}
+
+.choices button
+{
+    padding: 15px 17px;
+    justify-content: flex-start;
+    gap: 15px;
+    color: #94f2ff;
+    border: 1px solid #275473;
+    border-radius: 0;
+    background: #151d3e;
+    font-size: 1.08rem;
+}
+
+.choices button:hover
+{
+    background: #0f3a5b;
+    border-color: #75dfff;
+}
+
+.choices button span:first-of-type
+{
+    color: #effcff;
+}
+
+.choices button > :last-child
+{
+    margin-left: auto;
+}
+
+.action-hint
+{
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+}
+
+@media (max-width: 600px)
+{
+    .actions
+    {
+        gap: 9px;
+    }
+
+    .actions > *
+    {
+        flex: 1 0 auto;
+    }
+
+    .close
+    {
+        width: 31px;
+        top: 12px;
+        right: 11px;
+    }
+}

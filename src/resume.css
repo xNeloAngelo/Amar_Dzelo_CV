@@ -1,0 +1,364 @@
+address
+{
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+address a,
+address span
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: inherit;
+    text-decoration: none;
+}
+
+address a:hover
+{
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.resume
+{
+    --blue: #125cbb;
+    --ink: #122e50;
+    background: #edf4fc;
+    color: #334d69;
+    min-height: 100vh;
+    padding: 22px 5% 64px;
+    font:
+        1rem/1.53 'Segoe UI',
+        Arial,
+        sans-serif;
+    color-scheme: light;
+}
+
+.resume nav,
+.paper
+{
+    max-width: 1040px;
+    margin: auto;
+}
+
+.resume nav
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.resume nav > *
+{
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    font-weight: 600;
+    color: var(--blue);
+}
+
+.resume nav button:hover
+{
+    text-decoration: underline;
+}
+
+.resume nav a
+{
+    background: var(--blue);
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.resume nav a:hover
+{
+    background: #064797;
+}
+
+.resume :focus-visible
+{
+    outline-color: var(--blue);
+}
+
+.paper
+{
+    background: white;
+    border-top: 7px solid #146bd0;
+    box-shadow: 0 10px 45px #0d41771a;
+    padding: 5%;
+    animation: show 0.25s;
+}
+
+.paper header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #cee0f3;
+}
+
+.paper h1
+{
+    color: var(--ink);
+    font-size: clamp(2.7rem, 5vw, 4.4rem);
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+    margin: 0 0 12px;
+    outline: none;
+}
+
+.paper h2
+{
+    font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+    font-weight: 500;
+    color: var(--blue);
+}
+
+.paper address
+{
+    font-size: 0.97rem;
+}
+
+.paper address svg
+{
+    color: var(--blue);
+    width: 18px;
+    height: 18px;
+}
+
+.summary
+{
+    font-size: 1.09rem;
+    line-height: 1.66;
+    margin: 25px 0 32px;
+}
+
+.columns
+{
+    display: grid;
+    grid-template-columns: 1.9fr 1fr;
+    gap: 5.5%;
+}
+
+.columns aside
+{
+    border-left: 1px solid #cee0f3;
+    padding-left: 12%;
+}
+
+.paper h3
+{
+    color: var(--blue);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.105em;
+    text-transform: uppercase;
+    border-bottom: 2px solid #d5e5fa;
+    padding-bottom: 8px;
+    margin: 32px 0 18px;
+}
+
+.paper h3:first-child
+{
+    margin-top: 0;
+}
+
+.paper h4
+{
+    color: var(--ink);
+    font-size: 1.145rem;
+    line-height: 1.35;
+    margin: 4px 0;
+}
+
+.paper .skills h4
+{
+    font-size: 1rem;
+}
+
+.paper small
+{
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.paper article + article
+{
+    margin-top: 19px;
+}
+
+.paper article p
+{
+    margin: 6px 0;
+}
+
+.paper .experience ul
+{
+    padding-left: 19px;
+    margin: 10px 0;
+}
+
+.paper li
+{
+    margin: 7px 0;
+}
+
+.paper li::marker
+{
+    color: #166bcb;
+}
+
+@media (max-width: 800px)
+{
+    .columns
+    {
+        display: block;
+    }
+
+    .columns aside
+    {
+        border: none;
+        padding: 0;
+        margin-top: 28px;
+    }
+
+    .paper header
+    {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-bottom: 20px;
+    }
+
+    .resume
+    {
+        padding: 16px 3.5% 26px;
+    }
+
+    .paper
+    {
+        padding: 28px 6%;
+    }
+
+    .resume nav > *
+    {
+        font-size: 0.94rem;
+        gap: 6px;
+    }
+
+    .resume nav a
+    {
+        padding: 10px;
+    }
+
+    .paper address
+    {
+        font-size: 0.94rem;
+    }
+}
+
+@media print
+{
+    body
+    {
+        background: white !important;
+    }
+
+    .resume
+    {
+        padding: 0;
+        font-size: 10pt;
+        background: white;
+    }
+
+    .resume nav
+    {
+        display: none;
+    }
+
+    .paper
+    {
+        max-width: none;
+        box-shadow: none;
+        padding: 0;
+        border-width: 3pt;
+    }
+
+    .paper header
+    {
+        padding: 14pt 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .paper h1
+    {
+        font-size: 30pt;
+    }
+
+    .paper h2
+    {
+        font-size: 15pt;
+    }
+
+    .paper address
+    {
+        gap: 3pt;
+        font-size: 9pt;
+    }
+
+    .summary
+    {
+        font-size: 10pt;
+        margin: 12pt 0;
+    }
+
+    .paper h3
+    {
+        break-after: avoid;
+        font-size: 11pt;
+        margin: 14pt 0 6pt;
+    }
+
+    .paper h4,
+    .paper .skills h4
+    {
+        font-size: 11pt;
+    }
+
+    .paper small
+    {
+        font-size: 9pt;
+    }
+
+    .paper article
+    {
+        break-inside: avoid;
+    }
+
+    .paper article + article
+    {
+        margin-top: 10pt;
+    }
+
+    .columns
+    {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 5%;
+    }
+
+    .columns aside
+    {
+        padding: 0;
+        margin: 0;
+    }
+}
