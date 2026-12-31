@@ -1,3 +1,5 @@
+VIEW PAGE - https://xneloangelo.github.io/Amar_Dzelo_CV/
+
 Control Room
 
 My personal project is an interactive 3D CV. Its a small game with its own WebGL engine running inside a React site. I wanted to give people something special and a chance to explore my work via gamification, instead of just handing them a a4 page.
